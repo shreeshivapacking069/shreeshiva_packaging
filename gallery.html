@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Gallery - Shree Shiva Ent.</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-main">SHREE SHIVA</span>
+                <span class="logo-sub">ENT.</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="index.html#products">Products</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="index.html#why-us">Why Us</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+            <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-gold whatsapp-btn" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp Order
+            </a>
+        </div>
+    </header>
+
+    <!-- Gallery Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Design <span class="text-gold">Portfolio</span></h1>
+            <p>Mithai Boxes, Custom Carry Bags, aur Product Packaging ke exclusive designs</p>
+        </div>
+    </section>
+
+<!-- Category Filter Buttons -->
+<section class="gallery-section">
+    <div class="container">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Samples</button>
+            <button class="filter-btn" data-filter="mithai">Mithai Boxes</button>
+            <button class="filter-btn" data-filter="carrybags">Carry Bags</button>
+            <button class="filter-btn" data-filter="invitation">Invitation Card</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+
+            <!-- Mithai Box 1 -->
+            <div class="gallery-card" data-category="mithai">
+                <div class="gallery-img">
+                    <img src="Gallery/Gbox1.jpeg" alt="mithai">
+                    <div class="gallery-overlay"><span>Rigid Box</span></div>
+                </div>
+                <div class="gallery-info">
+                    <h4>Royal Ghewar Box</h4>
+                    <p>Gold Foil Stamping & Embossing</p>
+                </div>
+            </div>
+
+            <!-- Mithai Box 2 -->
+            <div class="gallery-card" data-category="mithai">
+                <div class="gallery-img">
+                    <img src="Gallery/Gbox2.jpeg" alt="mithai">
+                    <div class="gallery-overlay"><span>Rigid Box</span></div>
+                </div>
+                <div class="gallery-info">
+                    <h4>One piece Ghewar Box</h4>
+                    <p>Heavy Board Offset Printing</p>
+                </div>
+            </div>
+
+            <!-- Carry Bag 1 -->
+            <div class="gallery-card" data-category="carrybags">
+                <div class="gallery-img">
+                    <img src="Gallery/Cbag1.jpg" alt="Carry Bag">
+                    <div class="gallery-overlay"><span>carrybags</span></div>
+                </div>
+                <div class="gallery-info">
+                    <h4>non Non-Woven Carry Bag</h4>
+                    <p>Custom Offset Printed with Handle</p>
+                </div>
+            </div>
+
+            <!-- Carry Bag 2 -->
+            <div class="gallery-card" data-category="carrybags">
+                <div class="gallery-img">
+                    <img src="Gallery/HPbag1.jpeg" alt="Non-Woven Bag">
+                    <div class="gallery-overlay"><span>Non-Woven Bag</span></div>
+                </div>
+                <div class="gallery-info">
+                    <h4>Paper addition Carry Bag</h4>
+                    <p>High Durability Screen Printing</p>
+                </div>
+            </div>
+
+            <!-- Invitation card 1 -->
+            <div class="gallery-card" data-category="invitation">
+                <div class="gallery-img">
+                    <img src="Gallery/Weeding card 1.jpeg" alt="Invitation Card">
+                    <div class="gallery-overlay"><span>Weeding invitation Card</span></div>
+                </div>
+                <div class="gallery-info">
+                    <h4>Wedding & Festive Invitation Card</h4>
+                    <p>UV Lamination & Textured Finish</p>
+                </div>
+            </div>
+
+            <!-- Invitation card 2 -->
+            <div class="gallery-card" data-category="invitation" data-secondary="Gallery/weeding_couple1.jpeg">
+                <div class="gallery-img">
+                    <img src="Gallery/weeding_couple.jpeg" alt="Wedding Card">
+                    <div class="gallery-overlay"><span>Wedding Card</span></div>
+                </div>
+                <div class="gallery-info">
+                    <h4>Wedding Invitation Card</h4>
+                    <p>Outer Cover & Inside Leaflet</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>SHREE SHIVA ENT.</h3>
+                <p>Premium Packaging & Printing Solutions.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p><i class="fa-solid fa-phone"></i> +91 XXXXXXXXXX</p>
+                <p><i class="fa-solid fa-envelope"></i> info@shreeshivaent.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shree Shiva Ent. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <!-- Popup Modal for Single/Double Photos -->
+<!-- Popup Modal for Single/Double Photos -->
+<div id="imageModal" class="image-modal">
+    <span class="modal-close">&times;</span>
+    <div class="modal-images-wrapper">
+        <img class="modal-content" id="modalImage1">
+        <img class="modal-content" id="modalImage2" style="display: none;">
+    </div>
+    <div id="modalCaption" class="modal-caption"></div>
+</div>
+
+<!-- JavaScript File (Hamesha Sabse Niche) -->
+<script src="script.js"></script>
+</body>
+</html>
